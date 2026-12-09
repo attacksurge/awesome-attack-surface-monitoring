@@ -291,6 +291,16 @@ Look for the <img alt="Static Badge" src="https://img.shields.io/badge/Free_Vers
 
 
 <div align="center">
+    <a href="https://secably.com/" target="_blank">
+        <img src="https://raw.githubusercontent.com/0xtavian/awesome-attack-surface-monitoring/main/screenshots/secably.png" style="display: inline-block; vertical-align: middle;"/>
+    </a>
+    <a href="https://secably.com/pricing/" target="_blank"><img alt="Static Badge" src="https://img.shields.io/badge/Free_Version-Yes-green" style="display: inline-block; vertical-align: middle;"></a>
+</div>
+<br>
+<br>
+
+
+<div align="center">
     <a href="https://trickest.com/" target="_blank">
         <img src="https://raw.githubusercontent.com/0xtavian/awesome-attack-surface-monitoring/main/screenshots/trickest.png" style="display: inline-block; vertical-align: middle;"/>
     </a>
